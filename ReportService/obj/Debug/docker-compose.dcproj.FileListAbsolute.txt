@@ -1,0 +1,1 @@
+/Users/r.musairov/Downloads/project/ReportService/obj/Debug/docker-compose.dcproj.CoreCompileInputs.cache
